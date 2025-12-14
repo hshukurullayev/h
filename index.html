@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oylik Taqqoslash</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+
+            <div class="box box1">
+                <h3 class="title">Oylik Taqqosi</h3>
+                <canvas id="myChart"></canvas>
+            </div>
+
+            <div class="box box2">
+                <h3 class="title">Hodimlar Ro'yxati</h3>
+                <ul class="staff-list">
+                    <li>👨‍💼 Manager</li>
+                    <li>👨‍💻 Engineer</li>
+                    <li>🧑‍🔧 Staff</li>
+                    <li>📦 Other</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const data = {
+            labels: ['Manager', 'Engineer', 'Staff', 'Other'],
+            datasets: [{
+                data: [58, 24, 10, 8],
+                backgroundColor: [
+                    '#ff4d4d',
+                    '#4d79ff',
+                    '#4dff4d',
+                    '#ffd24d'
+                ]
+            }]
+        };
+
+        const config = {
+            type: 'doughnut',
+            data: data,
+        };
+
+        new Chart(
+            document.getElementById('myChart'),
+            config
+        );
+    </script>
+
+</body>
+</html>
